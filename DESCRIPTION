@@ -16,3 +16,5 @@ RoxygenNote: 7.3.2
 Imports:
     shiny,
     stats
+URL: https://github.com/Csmith324/SmithLab12
+BugReports: https://github.com/Csmith324/SmithLab12/issues
