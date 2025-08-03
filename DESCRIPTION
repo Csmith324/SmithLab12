@@ -1,0 +1,18 @@
+Package: SmithLab12
+Type: Package
+Title: Shiny Apps for hypothesis testing
+Version: 0.1.0
+Authors@R: person(
+    "Catherine", "Smith",
+    role = c("aut", "cre"),
+    email = "csmith11085@gmail.com",
+    comment = "Student"
+  )
+Description: This package contains two Shiny Apps, the first uses bootstrap and Monte Carlo simulation to simulate a Poisson distribution. The second app calculates the power of a two-sided hypothesis test. 
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.2
+Imports:
+    shiny,
+    stats
